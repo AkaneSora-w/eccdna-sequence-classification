@@ -1,0 +1,82 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Test, coverage and type-checking caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and local configuration
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Excel and spreadsheet files
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.ods
+
+# Text data files
+*.txt
+
+# Keep dependency files even though they use the .txt extension
+!requirements.txt
+!requirements-*.txt
+
+# Parquet datasets
+*.parquet
+
+# Common generated data/output directories
+data/
+datasets/
+output/
+outputs/
+results/
+temp/
+tmp/
+
+# Altri
+*.json
+*.csv
+*.png
